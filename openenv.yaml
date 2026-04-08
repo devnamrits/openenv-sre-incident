@@ -1,0 +1,4 @@
+name: "sre-incident-env"
+version: "1.0.0"
+description: "A real-world SRE infrastructure environment where an agent resolves server incidents."
+entrypoint: "sre_env:SREIncidentEnv" # Points to the file and class you just made
