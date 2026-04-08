@@ -59,9 +59,11 @@ uvicorn server.app:app --host 0.0.0.0 --port 8000
 
 **Terminal 2 (Agent Inference):**
 Ensure your API keys are exported before running the client.
+```bash
 export API_BASE_URL="https://api-inference.huggingface.co/v1/"
 export MODEL_NAME="meta-llama/Meta-Llama-3-8B-Instruct"
 export HF_TOKEN="your_hf_token_here"
+```
 
 python inference.py
 
