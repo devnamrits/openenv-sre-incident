@@ -81,15 +81,14 @@ docker run -p 8000:8000 sre-incident-env
 
 ## 📂 Project Structure
 
-```azure
-.
+```text
 ├── inference.py            # Async OpenAI client and evaluation loop
 ├── models.py               # Pydantic data contracts (Action/Observation)
 ├── client.py               # WebSocket client translator
 ├── openenv.yaml            # Environment deployment manifest
 ├── requirements.txt        # Locked dependency graph
 └── server/
-├── app.py              # ASGI FastAPI application
-├── environment.py      # Core state machine and game logic
-└── Dockerfile          # Container build instructions
+   ├── app.py              # ASGI FastAPI application
+   ├── environment.py      # Core state machine and game logic
+   └── Dockerfile          # Container build instructions
 ```
